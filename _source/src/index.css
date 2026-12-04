@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0px;
+  padding: 0px;
+  transition: 0.3s;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Inter", serif;
+  scroll-behavior: smooth;
+  color: white;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+body{background:#0a080c;font-size:16px}button,a{touch-action:manipulation}a:focus-visible,button:focus-visible{outline:2px solid #b8aaff;outline-offset:5px}.section-intro{text-align:center;position:relative;z-index:1}.section-intro .desc{margin-left:auto;margin-right:auto}.contact-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:20px;margin-top:28px;position:relative;z-index:2}.contact-note{font-size:14px;line-height:1.7;color:#b7b2bf;margin-top:20px;overflow-wrap:anywhere}.featureDesc,.desc{color:#b7b2bf}.featureDesc{font-size:16px}.delivery-steps{grid-template-columns:repeat(3,1fr);margin-top:45px}.member h3{font-size:20px}.member p{font-size:16px;line-height:1.7;color:#b7b2bf;margin-top:12px}.menu-toggle{display:none;border:0;background:transparent;font-size:26px;cursor:pointer}.faq-toggle{display:flex;width:100%;justify-content:space-between;gap:20px;text-align:left;background:transparent;border:0;font:inherit;font-size:16px;cursor:pointer}.faq .faq-toggle span{padding:0;display:inline;color:inherit}.faq p{color:#c3bdcb;line-height:1.7;margin-top:15px}.labsBlock{border-top:1px solid #ffffff12}.footerFlexTwo{gap:25px;flex-wrap:wrap}.footerFlexTwo .contact-note{max-width:540px;margin-top:0}.Navbar nav ul{gap:22px;font-size:14px}html{scroll-padding-top:120px}@media(max-width:1100px){.menu-toggle{display:block}}@media(max-width:650px){.delivery-steps{grid-template-columns:1fr}.contact-actions{flex-direction:column}.footerFlexTwo .contact-note{margin-top:16px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none}}
