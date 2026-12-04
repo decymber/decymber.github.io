@@ -14,7 +14,7 @@ function Navbar({ click }) {
                     <li><a href="#features">Solutions</a></li>
                     <li><a href="#solutions">Services</a></li>
                     <li><a href="#team">Approach</a></li>
-                    <li><a href="#labs">Labs</a></li>
+                    <li><a href="https://lab.decymber.com/">Labs</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ul>
                 <div className="toggle">
