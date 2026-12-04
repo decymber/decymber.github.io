@@ -10,7 +10,7 @@ function Sidebar({ effect, click }) {
                 <li><a href="#features" onClick={click}>Solutions</a></li>
                 <li><a href="#solutions" onClick={click}>Services</a></li>
                 <li><a href="#team" onClick={click}>Approach</a></li>
-                <li><a href="#labs" onClick={click}>Labs</a></li>
+                <li><a href="https://lab.decymber.com/" onClick={click}>Labs</a></li>
                 <li><a href="#faq" onClick={click}>FAQ</a></li>
             </ul>
         </div>
